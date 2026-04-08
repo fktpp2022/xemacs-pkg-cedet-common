@@ -1,0 +1,42 @@
+2023-03-21  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* Makefile (VERSION): XEmacs package 1.04 released.	
+
+2023-03-21  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* Makefile (ELCS): 
+	Remove a duplicate entry for cedet-compat.elc in this, something
+	which causes issues with non-GNU tar(1). Thank you for the
+	investigation, Mats Lidell!
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.03 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.02 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .hgignore: New file.
+	* *.el: Restore CVS keyword expansions.
+
+2008-02-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.01 released.
+
+2007-11-27  Mike Sperber  <mike@xemacs.org>
+
+	* mode-local.el (function-overload-p): Add missing autoload.
+
+2007-10-30  Mike Sperber  <mike@xemacs.org>
+
+	* cedet.el (cedet-version): 
+
+	* ezimage.el: Comment out load-path hackery.
+	(ezimage-find-image-on-load-path): Fix superfluous slashes in
+	directory search.
+
+	* Makefile (AUTHOR_VERSION): Import from CEDET 1.0pre4.
+
